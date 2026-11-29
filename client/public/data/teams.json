@@ -1,27 +1,27 @@
 [
   {
+    "id": 1,
+    "name": "India",
+    "shortName": "IND",
+    "slug": "india",
+    "group": null,
+    "iccRanking": 1,
+    "eloRating": 1723,
+    "championshipPct": 25.9,
+    "semifinalPct": 45.9,
+    "groupAdvancePct": 86.7
+  },
+  {
     "id": 2,
     "name": "Australia",
     "shortName": "AUS",
     "slug": "australia",
     "group": null,
     "iccRanking": 2,
-    "eloRating": 1763,
-    "championshipPct": 35.2,
-    "semifinalPct": 56.5,
-    "groupAdvancePct": 91.6
-  },
-  {
-    "id": 3,
-    "name": "New Zealand",
-    "shortName": "NZ",
-    "slug": "new-zealand",
-    "group": null,
-    "iccRanking": 3,
-    "eloRating": 1690,
-    "championshipPct": 18,
-    "semifinalPct": 37.5,
-    "groupAdvancePct": 93.6
+    "eloRating": 1720,
+    "championshipPct": 23.5,
+    "semifinalPct": 42.9,
+    "groupAdvancePct": 84
   },
   {
     "id": 9,
@@ -31,21 +31,9 @@
     "group": null,
     "iccRanking": 6,
     "eloRating": 1692,
-    "championshipPct": 16.6,
-    "semifinalPct": 34.5,
-    "groupAdvancePct": 79
-  },
-  {
-    "id": 1,
-    "name": "India",
-    "shortName": "IND",
-    "slug": "india",
-    "group": null,
-    "iccRanking": 1,
-    "eloRating": 1691,
-    "championshipPct": 14.9,
-    "semifinalPct": 31.2,
-    "groupAdvancePct": 73.2
+    "championshipPct": 15.6,
+    "semifinalPct": 31.1,
+    "groupAdvancePct": 73.4
   },
   {
     "id": 5,
@@ -54,10 +42,22 @@
     "slug": "england",
     "group": null,
     "iccRanking": 4,
-    "eloRating": 1622,
-    "championshipPct": 6.4,
-    "semifinalPct": 16.8,
-    "groupAdvancePct": 85.1
+    "eloRating": 1665,
+    "championshipPct": 14.1,
+    "semifinalPct": 30.9,
+    "groupAdvancePct": 91.1
+  },
+  {
+    "id": 3,
+    "name": "New Zealand",
+    "shortName": "NZ",
+    "slug": "new-zealand",
+    "group": null,
+    "iccRanking": 3,
+    "eloRating": 1659,
+    "championshipPct": 11.9,
+    "semifinalPct": 26.6,
+    "groupAdvancePct": 89.5
   },
   {
     "id": 4,
@@ -67,9 +67,9 @@
     "group": null,
     "iccRanking": 5,
     "eloRating": 1651,
-    "championshipPct": 6.3,
-    "semifinalPct": 14.6,
-    "groupAdvancePct": 47.6
+    "championshipPct": 6.2,
+    "semifinalPct": 13.4,
+    "groupAdvancePct": 47.5
   },
   {
     "id": 6,
@@ -79,9 +79,9 @@
     "group": null,
     "iccRanking": 7,
     "eloRating": 1567,
-    "championshipPct": 2.1,
-    "semifinalPct": 6.7,
-    "groupAdvancePct": 69.8
+    "championshipPct": 2.3,
+    "semifinalPct": 6.8,
+    "groupAdvancePct": 69.3
   },
   {
     "id": 8,
@@ -91,9 +91,9 @@
     "group": null,
     "iccRanking": 9,
     "eloRating": 1510,
-    "championshipPct": 0.4,
+    "championshipPct": 0.5,
     "semifinalPct": 1.7,
-    "groupAdvancePct": 37.9
+    "groupAdvancePct": 37
   },
   {
     "id": 7,
@@ -105,7 +105,19 @@
     "eloRating": 1465,
     "championshipPct": 0.1,
     "semifinalPct": 0.3,
-    "groupAdvancePct": 8.6
+    "groupAdvancePct": 8.4
+  },
+  {
+    "id": 10,
+    "name": "Zimbabwe",
+    "shortName": "ZIM",
+    "slug": "zimbabwe",
+    "group": null,
+    "iccRanking": 10,
+    "eloRating": 1349,
+    "championshipPct": 0,
+    "semifinalPct": 0,
+    "groupAdvancePct": 5.8
   },
   {
     "id": 11,
@@ -117,18 +129,6 @@
     "eloRating": 1360,
     "championshipPct": 0,
     "semifinalPct": 0,
-    "groupAdvancePct": 7.4
-  },
-  {
-    "id": 10,
-    "name": "Zimbabwe",
-    "shortName": "ZIM",
-    "slug": "zimbabwe",
-    "group": null,
-    "iccRanking": 10,
-    "eloRating": 1349,
-    "championshipPct": null,
-    "semifinalPct": 0,
-    "groupAdvancePct": 6.2
+    "groupAdvancePct": 7.2
   }
 ]

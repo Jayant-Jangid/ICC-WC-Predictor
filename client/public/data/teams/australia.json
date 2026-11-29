@@ -5,11 +5,32 @@
   "slug": "australia",
   "group": null,
   "iccRanking": 2,
-  "eloRating": 1763,
-  "formScore": 0.806,
-  "championshipPct": 35.2,
-  "semifinalPct": 56.5,
+  "eloRating": 1720,
+  "formScore": 0.556,
+  "championshipPct": 23.5,
+  "semifinalPct": 42.9,
   "recentForm": [
+    {
+      "date": "2026-11-18",
+      "opponent": "England",
+      "opponentShort": "ENG",
+      "result": "L",
+      "margin": "97 runs"
+    },
+    {
+      "date": "2026-11-15",
+      "opponent": "England",
+      "opponentShort": "ENG",
+      "result": "L",
+      "margin": "135 runs"
+    },
+    {
+      "date": "2026-11-13",
+      "opponent": "England",
+      "opponentShort": "ENG",
+      "result": "W",
+      "margin": "7 wkts"
+    },
     {
       "date": "2026-10-14",
       "opponent": "Bangladesh",
@@ -93,27 +114,6 @@
       "opponentShort": "BAN",
       "result": "L",
       "margin": "86 runs"
-    },
-    {
-      "date": "2026-06-04",
-      "opponent": "Pakistan",
-      "opponentShort": "PAK",
-      "result": "L",
-      "margin": "4 wkts"
-    },
-    {
-      "date": "2026-06-02",
-      "opponent": "Pakistan",
-      "opponentShort": "PAK",
-      "result": "W",
-      "margin": "41 runs"
-    },
-    {
-      "date": "2026-05-30",
-      "opponent": "Pakistan",
-      "opponentShort": "PAK",
-      "result": "L",
-      "margin": "5 wkts"
     }
   ],
   "players": []

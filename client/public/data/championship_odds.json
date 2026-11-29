@@ -1,77 +1,77 @@
 {
-  "generatedAt": "2026-11-22T05:12:22.465Z",
+  "generatedAt": "2026-11-29T05:43:23.255Z",
   "simulationsRun": 50000,
   "odds": [
+    {
+      "name": "India",
+      "shortName": "IND",
+      "slug": "india",
+      "championshipPct": 25.9,
+      "semifinalPct": 45.9,
+      "groupAdvancePct": 86.7,
+      "eloRating": 1723
+    },
     {
       "name": "Australia",
       "shortName": "AUS",
       "slug": "australia",
-      "championshipPct": 35.2,
-      "semifinalPct": 56.5,
-      "groupAdvancePct": 91.6,
-      "eloRating": 1763
-    },
-    {
-      "name": "New Zealand",
-      "shortName": "NZ",
-      "slug": "new-zealand",
-      "championshipPct": 18,
-      "semifinalPct": 37.5,
-      "groupAdvancePct": 93.6,
-      "eloRating": 1690
+      "championshipPct": 23.5,
+      "semifinalPct": 42.9,
+      "groupAdvancePct": 84,
+      "eloRating": 1720
     },
     {
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "championshipPct": 16.6,
-      "semifinalPct": 34.5,
-      "groupAdvancePct": 79,
+      "championshipPct": 15.6,
+      "semifinalPct": 31.1,
+      "groupAdvancePct": 73.4,
       "eloRating": 1692
-    },
-    {
-      "name": "India",
-      "shortName": "IND",
-      "slug": "india",
-      "championshipPct": 14.9,
-      "semifinalPct": 31.2,
-      "groupAdvancePct": 73.2,
-      "eloRating": 1691
     },
     {
       "name": "England",
       "shortName": "ENG",
       "slug": "england",
-      "championshipPct": 6.4,
-      "semifinalPct": 16.8,
-      "groupAdvancePct": 85.1,
-      "eloRating": 1622
+      "championshipPct": 14.1,
+      "semifinalPct": 30.9,
+      "groupAdvancePct": 91.1,
+      "eloRating": 1665
+    },
+    {
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "slug": "new-zealand",
+      "championshipPct": 11.9,
+      "semifinalPct": 26.6,
+      "groupAdvancePct": 89.5,
+      "eloRating": 1659
     },
     {
       "name": "Pakistan",
       "shortName": "PAK",
       "slug": "pakistan",
-      "championshipPct": 6.3,
-      "semifinalPct": 14.6,
-      "groupAdvancePct": 47.6,
+      "championshipPct": 6.2,
+      "semifinalPct": 13.4,
+      "groupAdvancePct": 47.5,
       "eloRating": 1651
     },
     {
       "name": "Sri Lanka",
       "shortName": "SL",
       "slug": "sri-lanka",
-      "championshipPct": 2.1,
-      "semifinalPct": 6.7,
-      "groupAdvancePct": 69.8,
+      "championshipPct": 2.3,
+      "semifinalPct": 6.8,
+      "groupAdvancePct": 69.3,
       "eloRating": 1567
     },
     {
       "name": "Afghanistan",
       "shortName": "AFG",
       "slug": "afghanistan",
-      "championshipPct": 0.4,
+      "championshipPct": 0.5,
       "semifinalPct": 1.7,
-      "groupAdvancePct": 37.9,
+      "groupAdvancePct": 37,
       "eloRating": 1510
     },
     {
@@ -80,8 +80,17 @@
       "slug": "bangladesh",
       "championshipPct": 0.1,
       "semifinalPct": 0.3,
-      "groupAdvancePct": 8.6,
+      "groupAdvancePct": 8.4,
       "eloRating": 1465
+    },
+    {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "championshipPct": 0,
+      "semifinalPct": 0,
+      "groupAdvancePct": 5.8,
+      "eloRating": 1349
     },
     {
       "name": "Namibia",
@@ -89,17 +98,8 @@
       "slug": "namibia",
       "championshipPct": 0,
       "semifinalPct": 0,
-      "groupAdvancePct": 7.4,
+      "groupAdvancePct": 7.2,
       "eloRating": 1360
-    },
-    {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "championshipPct": null,
-      "semifinalPct": 0,
-      "groupAdvancePct": 6.2,
-      "eloRating": 1349
     }
   ]
 }

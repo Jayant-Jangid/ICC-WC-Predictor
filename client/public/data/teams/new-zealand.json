@@ -5,11 +5,39 @@
   "slug": "new-zealand",
   "group": null,
   "iccRanking": 3,
-  "eloRating": 1690,
-  "formScore": 0.472,
-  "championshipPct": 18,
-  "semifinalPct": 37.5,
+  "eloRating": 1659,
+  "formScore": 0.306,
+  "championshipPct": 11.9,
+  "semifinalPct": 26.6,
   "recentForm": [
+    {
+      "date": "2026-11-15",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "L",
+      "margin": "22 runs"
+    },
+    {
+      "date": "2026-11-13",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "W",
+      "margin": "244 runs"
+    },
+    {
+      "date": "2026-11-07",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "L",
+      "margin": "4 runs"
+    },
+    {
+      "date": "2026-11-04",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "L",
+      "margin": "5 wkts"
+    },
     {
       "date": "2026-05-16",
       "opponent": "England",
@@ -86,34 +114,6 @@
       "opponentShort": "ZIM",
       "result": "W",
       "margin": "180 runs"
-    },
-    {
-      "date": "2026-01-18",
-      "opponent": "India",
-      "opponentShort": "IND",
-      "result": "W",
-      "margin": "41 runs"
-    },
-    {
-      "date": "2026-01-14",
-      "opponent": "India",
-      "opponentShort": "IND",
-      "result": "W",
-      "margin": "7 wkts"
-    },
-    {
-      "date": "2026-01-11",
-      "opponent": "India",
-      "opponentShort": "IND",
-      "result": "L",
-      "margin": "4 wkts"
-    },
-    {
-      "date": "2025-11-01",
-      "opponent": "England",
-      "opponentShort": "ENG",
-      "result": "W",
-      "margin": "2 wkts"
     }
   ],
   "players": []

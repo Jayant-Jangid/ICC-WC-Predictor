@@ -5,11 +5,32 @@
   "slug": "england",
   "group": null,
   "iccRanking": 4,
-  "eloRating": 1622,
-  "formScore": 0.417,
-  "championshipPct": 6.4,
-  "semifinalPct": 16.8,
+  "eloRating": 1665,
+  "formScore": 0.583,
+  "championshipPct": 14.1,
+  "semifinalPct": 30.9,
   "recentForm": [
+    {
+      "date": "2026-11-18",
+      "opponent": "Australia",
+      "opponentShort": "AUS",
+      "result": "W",
+      "margin": "97 runs"
+    },
+    {
+      "date": "2026-11-15",
+      "opponent": "Australia",
+      "opponentShort": "AUS",
+      "result": "W",
+      "margin": "135 runs"
+    },
+    {
+      "date": "2026-11-13",
+      "opponent": "Australia",
+      "opponentShort": "AUS",
+      "result": "L",
+      "margin": "7 wkts"
+    },
     {
       "date": "2026-10-29",
       "opponent": "Sri Lanka",
@@ -93,27 +114,6 @@
       "opponentShort": "NZ",
       "result": "W",
       "margin": "1 wkts"
-    },
-    {
-      "date": "2026-01-27",
-      "opponent": "Sri Lanka",
-      "opponentShort": "SL",
-      "result": "W",
-      "margin": "53 runs"
-    },
-    {
-      "date": "2026-01-24",
-      "opponent": "Sri Lanka",
-      "opponentShort": "SL",
-      "result": "W",
-      "margin": "5 wkts"
-    },
-    {
-      "date": "2026-01-22",
-      "opponent": "Sri Lanka",
-      "opponentShort": "SL",
-      "result": "L",
-      "margin": "19 runs"
     }
   ],
   "players": []

@@ -5,11 +5,25 @@
   "slug": "bangladesh",
   "group": null,
   "iccRanking": 8,
-  "eloRating": 1465,
-  "formScore": 0.111,
-  "championshipPct": 0.1,
-  "semifinalPct": 0.3,
+  "eloRating": 1449,
+  "formScore": 0.056,
+  "championshipPct": 0,
+  "semifinalPct": 0.2,
   "recentForm": [
+    {
+      "date": "2026-12-04",
+      "opponent": "South Africa",
+      "opponentShort": "SA",
+      "result": "L",
+      "margin": "123 runs"
+    },
+    {
+      "date": "2026-12-01",
+      "opponent": "South Africa",
+      "opponentShort": "SA",
+      "result": "L",
+      "margin": "6 wkts"
+    },
     {
       "date": "2026-10-17",
       "opponent": "Zimbabwe",
@@ -100,20 +114,6 @@
       "opponentShort": "SL",
       "result": "L",
       "margin": "4 wkts"
-    },
-    {
-      "date": "2026-04-20",
-      "opponent": "Sri Lanka",
-      "opponentShort": "SL",
-      "result": "W",
-      "margin": "3 wkts"
-    },
-    {
-      "date": "2026-04-20",
-      "opponent": "New Zealand",
-      "opponentShort": "NZ",
-      "result": "W",
-      "margin": "6 wkts"
     }
   ],
   "players": []

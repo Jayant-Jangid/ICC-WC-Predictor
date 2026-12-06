@@ -5,11 +5,25 @@
   "slug": "south-africa",
   "group": null,
   "iccRanking": 6,
-  "eloRating": 1692,
-  "formScore": 0.694,
-  "championshipPct": 15.6,
-  "semifinalPct": 31.1,
+  "eloRating": 1708,
+  "formScore": 0.833,
+  "championshipPct": 18.5,
+  "semifinalPct": 35.2,
   "recentForm": [
+    {
+      "date": "2026-12-04",
+      "opponent": "Bangladesh",
+      "opponentShort": "BAN",
+      "result": "W",
+      "margin": "123 runs"
+    },
+    {
+      "date": "2026-12-01",
+      "opponent": "Bangladesh",
+      "opponentShort": "BAN",
+      "result": "W",
+      "margin": "6 wkts"
+    },
     {
       "date": "2026-09-30",
       "opponent": "Australia",
@@ -100,20 +114,6 @@
       "opponentShort": "IND",
       "result": "L",
       "margin": "9 wkts"
-    },
-    {
-      "date": "2025-12-03",
-      "opponent": "India",
-      "opponentShort": "IND",
-      "result": "W",
-      "margin": "4 wkts"
-    },
-    {
-      "date": "2025-11-30",
-      "opponent": "India",
-      "opponentShort": "IND",
-      "result": "L",
-      "margin": "17 runs"
     }
   ],
   "players": []

@@ -26,14 +26,14 @@
       "shortName": "IND",
       "slug": "india",
       "eloRating": 1723,
-      "winPct": 52.1
+      "winPct": 51.1
     },
     "teamB": {
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 47.9
+      "eloRating": 1716,
+      "winPct": 48.9
     },
     "h2h": {
       "total": 30,
@@ -152,40 +152,19 @@
       "shortName": "IND",
       "slug": "india",
       "eloRating": 1723,
-      "winPct": 82.9
+      "winPct": 83.5
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 17.1
+      "eloRating": 1442,
+      "winPct": 16.5
     },
     "h2h": {
       "total": 12,
       "aWins": 6,
       "bWins": 4
-    }
-  },
-  "IND-ZIM": {
-    "teamA": {
-      "name": "India",
-      "shortName": "IND",
-      "slug": "india",
-      "eloRating": 1723,
-      "winPct": 89.6
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 10.4
-    },
-    "h2h": {
-      "total": 6,
-      "aWins": 6,
-      "bWins": 0
     }
   },
   "IND-NAM": {
@@ -209,20 +188,41 @@
       "bWins": null
     }
   },
+  "IND-ZIM": {
+    "teamA": {
+      "name": "India",
+      "shortName": "IND",
+      "slug": "india",
+      "eloRating": 1723,
+      "winPct": 89.6
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 10.4
+    },
+    "h2h": {
+      "total": 6,
+      "aWins": 6,
+      "bWins": 0
+    }
+  },
   "AUS-SA": {
     "teamA": {
       "name": "Australia",
       "shortName": "AUS",
       "slug": "australia",
       "eloRating": 1720,
-      "winPct": 51.7
+      "winPct": 50.6
     },
     "teamB": {
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 48.3
+      "eloRating": 1716,
+      "winPct": 49.4
     },
     "h2h": {
       "total": 22,
@@ -341,40 +341,19 @@
       "shortName": "AUS",
       "slug": "australia",
       "eloRating": 1720,
-      "winPct": 82.6
+      "winPct": 83.2
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 17.4
+      "eloRating": 1442,
+      "winPct": 16.8
     },
     "h2h": {
       "total": 13,
       "aWins": 11,
       "bWins": 2
-    }
-  },
-  "AUS-ZIM": {
-    "teamA": {
-      "name": "Australia",
-      "shortName": "AUS",
-      "slug": "australia",
-      "eloRating": 1720,
-      "winPct": 89.5
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 10.5
-    },
-    "h2h": {
-      "total": 6,
-      "aWins": 5,
-      "bWins": 1
     }
   },
   "AUS-NAM": {
@@ -398,20 +377,41 @@
       "bWins": null
     }
   },
+  "AUS-ZIM": {
+    "teamA": {
+      "name": "Australia",
+      "shortName": "AUS",
+      "slug": "australia",
+      "eloRating": 1720,
+      "winPct": 89.5
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 10.5
+    },
+    "h2h": {
+      "total": 6,
+      "aWins": 5,
+      "bWins": 1
+    }
+  },
   "SA-ENG": {
     "teamA": {
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 56.3
+      "eloRating": 1716,
+      "winPct": 57.3
     },
     "teamB": {
       "name": "England",
       "shortName": "ENG",
       "slug": "england",
       "eloRating": 1665,
-      "winPct": 43.7
+      "winPct": 42.7
     },
     "h2h": {
       "total": 25,
@@ -424,15 +424,15 @@
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 57.1
+      "eloRating": 1716,
+      "winPct": 58.2
     },
     "teamB": {
       "name": "New Zealand",
       "shortName": "NZ",
       "slug": "new-zealand",
       "eloRating": 1659,
-      "winPct": 42.9
+      "winPct": 41.8
     },
     "h2h": {
       "total": 15,
@@ -445,15 +445,15 @@
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 58.2
+      "eloRating": 1716,
+      "winPct": 59.2
     },
     "teamB": {
       "name": "Pakistan",
       "shortName": "PAK",
       "slug": "pakistan",
       "eloRating": 1651,
-      "winPct": 41.8
+      "winPct": 40.8
     },
     "h2h": {
       "total": 34,
@@ -466,15 +466,15 @@
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 69.3
+      "eloRating": 1716,
+      "winPct": 70.2
     },
     "teamB": {
       "name": "Sri Lanka",
       "shortName": "SL",
       "slug": "sri-lanka",
       "eloRating": 1567,
-      "winPct": 30.7
+      "winPct": 29.8
     },
     "h2h": {
       "total": 19,
@@ -487,15 +487,15 @@
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 75.8
+      "eloRating": 1716,
+      "winPct": 76.6
     },
     "teamB": {
       "name": "Afghanistan",
       "shortName": "AFG",
       "slug": "afghanistan",
       "eloRating": 1510,
-      "winPct": 24.2
+      "winPct": 23.4
     },
     "h2h": {
       "total": 0,
@@ -508,41 +508,20 @@
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 81.7
+      "eloRating": 1716,
+      "winPct": 82.9
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 18.3
+      "eloRating": 1442,
+      "winPct": 17.1
     },
     "h2h": {
-      "total": 12,
-      "aWins": 8,
+      "total": 13,
+      "aWins": 9,
       "bWins": 4
-    }
-  },
-  "SA-ZIM": {
-    "teamA": {
-      "name": "South Africa",
-      "shortName": "SA",
-      "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 88.8
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 11.2
-    },
-    "h2h": {
-      "total": 0,
-      "aWins": null,
-      "bWins": null
     }
   },
   "SA-NAM": {
@@ -550,20 +529,41 @@
       "name": "South Africa",
       "shortName": "SA",
       "slug": "south-africa",
-      "eloRating": 1708,
-      "winPct": 88.2
+      "eloRating": 1716,
+      "winPct": 88.6
     },
     "teamB": {
       "name": "Namibia",
       "shortName": "NAM",
       "slug": "namibia",
       "eloRating": 1360,
-      "winPct": 11.8
+      "winPct": 11.4
     },
     "h2h": {
       "total": 3,
       "aWins": 3,
       "bWins": 0
+    }
+  },
+  "SA-ZIM": {
+    "teamA": {
+      "name": "South Africa",
+      "shortName": "SA",
+      "slug": "south-africa",
+      "eloRating": 1716,
+      "winPct": 89.2
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 10.8
+    },
+    "h2h": {
+      "total": 0,
+      "aWins": null,
+      "bWins": null
     }
   },
   "ENG-NZ": {
@@ -656,40 +656,19 @@
       "shortName": "ENG",
       "slug": "england",
       "eloRating": 1665,
-      "winPct": 77.6
+      "winPct": 78.3
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 22.4
+      "eloRating": 1442,
+      "winPct": 21.7
     },
     "h2h": {
       "total": 7,
       "aWins": 6,
       "bWins": 1
-    }
-  },
-  "ENG-ZIM": {
-    "teamA": {
-      "name": "England",
-      "shortName": "ENG",
-      "slug": "england",
-      "eloRating": 1665,
-      "winPct": 86
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 14
-    },
-    "h2h": {
-      "total": 0,
-      "aWins": null,
-      "bWins": null
     }
   },
   "ENG-NAM": {
@@ -706,6 +685,27 @@
       "slug": "namibia",
       "eloRating": 1360,
       "winPct": 14.7
+    },
+    "h2h": {
+      "total": 0,
+      "aWins": null,
+      "bWins": null
+    }
+  },
+  "ENG-ZIM": {
+    "teamA": {
+      "name": "England",
+      "shortName": "ENG",
+      "slug": "england",
+      "eloRating": 1665,
+      "winPct": 86
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 14
     },
     "h2h": {
       "total": 0,
@@ -782,40 +782,19 @@
       "shortName": "NZ",
       "slug": "new-zealand",
       "eloRating": 1659,
-      "winPct": 77
+      "winPct": 77.7
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 23
+      "eloRating": 1442,
+      "winPct": 22.3
     },
     "h2h": {
       "total": 23,
       "aWins": 17,
       "bWins": 3
-    }
-  },
-  "NZ-ZIM": {
-    "teamA": {
-      "name": "New Zealand",
-      "shortName": "NZ",
-      "slug": "new-zealand",
-      "eloRating": 1659,
-      "winPct": 85.6
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 14.4
-    },
-    "h2h": {
-      "total": 3,
-      "aWins": 3,
-      "bWins": 0
     }
   },
   "NZ-NAM": {
@@ -837,6 +816,27 @@
       "total": 0,
       "aWins": null,
       "bWins": null
+    }
+  },
+  "NZ-ZIM": {
+    "teamA": {
+      "name": "New Zealand",
+      "shortName": "NZ",
+      "slug": "new-zealand",
+      "eloRating": 1659,
+      "winPct": 85.6
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 14.4
+    },
+    "h2h": {
+      "total": 3,
+      "aWins": 3,
+      "bWins": 0
     }
   },
   "PAK-SL": {
@@ -887,40 +887,19 @@
       "shortName": "PAK",
       "slug": "pakistan",
       "eloRating": 1651,
-      "winPct": 76.2
+      "winPct": 76.9
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 23.8
+      "eloRating": 1442,
+      "winPct": 23.1
     },
     "h2h": {
       "total": 13,
       "aWins": 6,
       "bWins": 6
-    }
-  },
-  "PAK-ZIM": {
-    "teamA": {
-      "name": "Pakistan",
-      "shortName": "PAK",
-      "slug": "pakistan",
-      "eloRating": 1651,
-      "winPct": 85.1
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 14.9
-    },
-    "h2h": {
-      "total": 10,
-      "aWins": 8,
-      "bWins": 1
     }
   },
   "PAK-NAM": {
@@ -942,6 +921,27 @@
       "total": 0,
       "aWins": null,
       "bWins": null
+    }
+  },
+  "PAK-ZIM": {
+    "teamA": {
+      "name": "Pakistan",
+      "shortName": "PAK",
+      "slug": "pakistan",
+      "eloRating": 1651,
+      "winPct": 85.1
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 14.9
+    },
+    "h2h": {
+      "total": 10,
+      "aWins": 8,
+      "bWins": 1
     }
   },
   "SL-AFG": {
@@ -971,40 +971,19 @@
       "shortName": "SL",
       "slug": "sri-lanka",
       "eloRating": 1567,
-      "winPct": 66.4
+      "winPct": 67.3
     },
     "teamB": {
       "name": "Bangladesh",
       "shortName": "BAN",
       "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 33.6
+      "eloRating": 1442,
+      "winPct": 32.7
     },
     "h2h": {
       "total": 21,
       "aWins": 13,
       "bWins": 7
-    }
-  },
-  "SL-ZIM": {
-    "teamA": {
-      "name": "Sri Lanka",
-      "shortName": "SL",
-      "slug": "sri-lanka",
-      "eloRating": 1567,
-      "winPct": 77.9
-    },
-    "teamB": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 22.1
-    },
-    "h2h": {
-      "total": 9,
-      "aWins": 7,
-      "bWins": 1
     }
   },
   "SL-NAM": {
@@ -1028,41 +1007,41 @@
       "bWins": null
     }
   },
-  "AFG-BAN": {
+  "SL-ZIM": {
     "teamA": {
-      "name": "Afghanistan",
-      "shortName": "AFG",
-      "slug": "afghanistan",
-      "eloRating": 1510,
-      "winPct": 58.7
-    },
-    "teamB": {
-      "name": "Bangladesh",
-      "shortName": "BAN",
-      "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 41.3
-    },
-    "h2h": {
-      "total": 0,
-      "aWins": null,
-      "bWins": null
-    }
-  },
-  "AFG-ZIM": {
-    "teamA": {
-      "name": "Afghanistan",
-      "shortName": "AFG",
-      "slug": "afghanistan",
-      "eloRating": 1510,
-      "winPct": 71.7
+      "name": "Sri Lanka",
+      "shortName": "SL",
+      "slug": "sri-lanka",
+      "eloRating": 1567,
+      "winPct": 77.9
     },
     "teamB": {
       "name": "Zimbabwe",
       "shortName": "ZIM",
       "slug": "zimbabwe",
       "eloRating": 1349,
-      "winPct": 28.3
+      "winPct": 22.1
+    },
+    "h2h": {
+      "total": 9,
+      "aWins": 7,
+      "bWins": 1
+    }
+  },
+  "AFG-BAN": {
+    "teamA": {
+      "name": "Afghanistan",
+      "shortName": "AFG",
+      "slug": "afghanistan",
+      "eloRating": 1510,
+      "winPct": 59.7
+    },
+    "teamB": {
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "slug": "bangladesh",
+      "eloRating": 1442,
+      "winPct": 40.3
     },
     "h2h": {
       "total": 0,
@@ -1091,41 +1070,20 @@
       "bWins": null
     }
   },
-  "BAN-ZIM": {
+  "AFG-ZIM": {
     "teamA": {
-      "name": "Bangladesh",
-      "shortName": "BAN",
-      "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 64.1
+      "name": "Afghanistan",
+      "shortName": "AFG",
+      "slug": "afghanistan",
+      "eloRating": 1510,
+      "winPct": 71.7
     },
     "teamB": {
       "name": "Zimbabwe",
       "shortName": "ZIM",
       "slug": "zimbabwe",
       "eloRating": 1349,
-      "winPct": 35.9
-    },
-    "h2h": {
-      "total": 14,
-      "aWins": 9,
-      "bWins": 5
-    }
-  },
-  "BAN-NAM": {
-    "teamA": {
-      "name": "Bangladesh",
-      "shortName": "BAN",
-      "slug": "bangladesh",
-      "eloRating": 1449,
-      "winPct": 62.6
-    },
-    "teamB": {
-      "name": "Namibia",
-      "shortName": "NAM",
-      "slug": "namibia",
-      "eloRating": 1360,
-      "winPct": 37.4
+      "winPct": 28.3
     },
     "h2h": {
       "total": 0,
@@ -1133,20 +1091,62 @@
       "bWins": null
     }
   },
-  "ZIM-NAM": {
+  "BAN-NAM": {
     "teamA": {
-      "name": "Zimbabwe",
-      "shortName": "ZIM",
-      "slug": "zimbabwe",
-      "eloRating": 1349,
-      "winPct": 48.4
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "slug": "bangladesh",
+      "eloRating": 1442,
+      "winPct": 61.6
     },
     "teamB": {
       "name": "Namibia",
       "shortName": "NAM",
       "slug": "namibia",
       "eloRating": 1360,
+      "winPct": 38.4
+    },
+    "h2h": {
+      "total": 0,
+      "aWins": null,
+      "bWins": null
+    }
+  },
+  "BAN-ZIM": {
+    "teamA": {
+      "name": "Bangladesh",
+      "shortName": "BAN",
+      "slug": "bangladesh",
+      "eloRating": 1442,
+      "winPct": 63.1
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 36.9
+    },
+    "h2h": {
+      "total": 14,
+      "aWins": 9,
+      "bWins": 5
+    }
+  },
+  "NAM-ZIM": {
+    "teamA": {
+      "name": "Namibia",
+      "shortName": "NAM",
+      "slug": "namibia",
+      "eloRating": 1360,
       "winPct": 51.6
+    },
+    "teamB": {
+      "name": "Zimbabwe",
+      "shortName": "ZIM",
+      "slug": "zimbabwe",
+      "eloRating": 1349,
+      "winPct": 48.4
     },
     "h2h": {
       "total": 0,

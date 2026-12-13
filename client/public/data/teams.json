@@ -7,8 +7,8 @@
     "group": null,
     "iccRanking": 1,
     "eloRating": 1723,
-    "championshipPct": 24.7,
-    "semifinalPct": 44.6,
+    "championshipPct": 24.2,
+    "semifinalPct": 44.4,
     "groupAdvancePct": 86.1
   },
   {
@@ -19,9 +19,9 @@
     "group": null,
     "iccRanking": 2,
     "eloRating": 1720,
-    "championshipPct": 23,
-    "semifinalPct": 42,
-    "groupAdvancePct": 83.4
+    "championshipPct": 22.7,
+    "semifinalPct": 41.7,
+    "groupAdvancePct": 83.1
   },
   {
     "id": 9,
@@ -30,10 +30,10 @@
     "slug": "south-africa",
     "group": null,
     "iccRanking": 6,
-    "eloRating": 1708,
-    "championshipPct": 18.5,
-    "semifinalPct": 35.2,
-    "groupAdvancePct": 76.5
+    "eloRating": 1716,
+    "championshipPct": 19.8,
+    "semifinalPct": 37,
+    "groupAdvancePct": 77.8
   },
   {
     "id": 5,
@@ -43,9 +43,9 @@
     "group": null,
     "iccRanking": 4,
     "eloRating": 1665,
-    "championshipPct": 14,
-    "semifinalPct": 30.7,
-    "groupAdvancePct": 90.8
+    "championshipPct": 13.6,
+    "semifinalPct": 30.1,
+    "groupAdvancePct": 90.9
   },
   {
     "id": 3,
@@ -56,7 +56,7 @@
     "iccRanking": 3,
     "eloRating": 1659,
     "championshipPct": 11.5,
-    "semifinalPct": 25.9,
+    "semifinalPct": 25.7,
     "groupAdvancePct": 89.3
   },
   {
@@ -67,9 +67,9 @@
     "group": null,
     "iccRanking": 5,
     "eloRating": 1651,
-    "championshipPct": 5.7,
-    "semifinalPct": 13.1,
-    "groupAdvancePct": 47
+    "championshipPct": 5.6,
+    "semifinalPct": 12.7,
+    "groupAdvancePct": 46.6
   },
   {
     "id": 6,
@@ -79,9 +79,9 @@
     "group": null,
     "iccRanking": 7,
     "eloRating": 1567,
-    "championshipPct": 2.1,
-    "semifinalPct": 6.4,
-    "groupAdvancePct": 69.3
+    "championshipPct": 2,
+    "semifinalPct": 6.3,
+    "groupAdvancePct": 69.2
   },
   {
     "id": 8,
@@ -92,8 +92,8 @@
     "iccRanking": 9,
     "eloRating": 1510,
     "championshipPct": 0.4,
-    "semifinalPct": 1.7,
-    "groupAdvancePct": 37.2
+    "semifinalPct": 1.6,
+    "groupAdvancePct": 37.1
   },
   {
     "id": 7,
@@ -102,22 +102,10 @@
     "slug": "bangladesh",
     "group": null,
     "iccRanking": 8,
-    "eloRating": 1449,
-    "championshipPct": 0,
+    "eloRating": 1442,
+    "championshipPct": 0.1,
     "semifinalPct": 0.2,
-    "groupAdvancePct": 7.1
-  },
-  {
-    "id": 10,
-    "name": "Zimbabwe",
-    "shortName": "ZIM",
-    "slug": "zimbabwe",
-    "group": null,
-    "iccRanking": 10,
-    "eloRating": 1349,
-    "championshipPct": 0,
-    "semifinalPct": 0,
-    "groupAdvancePct": 5.9
+    "groupAdvancePct": 6.5
   },
   {
     "id": 11,
@@ -129,6 +117,18 @@
     "eloRating": 1360,
     "championshipPct": 0,
     "semifinalPct": 0,
-    "groupAdvancePct": 7.6
+    "groupAdvancePct": 7.4
+  },
+  {
+    "id": 10,
+    "name": "Zimbabwe",
+    "shortName": "ZIM",
+    "slug": "zimbabwe",
+    "group": null,
+    "iccRanking": 10,
+    "eloRating": 1349,
+    "championshipPct": 0,
+    "semifinalPct": 0,
+    "groupAdvancePct": 6.1
   }
 ]

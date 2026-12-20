@@ -64,12 +64,12 @@
       {
         "name": "India",
         "shortName": "IND",
-        "eloRating": 1723
+        "eloRating": 1758
       },
       {
         "name": "Australia",
         "shortName": "AUS",
-        "eloRating": 1720
+        "eloRating": 1733
       },
       {
         "name": "Pakistan",
@@ -79,12 +79,12 @@
       {
         "name": "South Africa",
         "shortName": "SA",
-        "eloRating": 1716
+        "eloRating": 1678
       },
       {
         "name": "Bangladesh",
         "shortName": "BAN",
-        "eloRating": 1442
+        "eloRating": 1433
       },
       {
         "name": "TBD-Qualifier-1",
@@ -106,12 +106,12 @@
       {
         "name": "New Zealand",
         "shortName": "NZ",
-        "eloRating": 1659
+        "eloRating": 1667
       },
       {
         "name": "Sri Lanka",
         "shortName": "SL",
-        "eloRating": 1567
+        "eloRating": 1557
       },
       {
         "name": "Afghanistan",

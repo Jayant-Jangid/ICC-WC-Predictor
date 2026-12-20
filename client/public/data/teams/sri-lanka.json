@@ -5,11 +5,39 @@
   "slug": "sri-lanka",
   "group": null,
   "iccRanking": 7,
-  "eloRating": 1567,
-  "formScore": 0.361,
-  "championshipPct": 2,
-  "semifinalPct": 6.3,
+  "eloRating": 1557,
+  "formScore": 0.222,
+  "championshipPct": 1.5,
+  "semifinalPct": 5,
   "recentForm": [
+    {
+      "date": "2026-12-19",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "L",
+      "margin": "9 wkts"
+    },
+    {
+      "date": "2026-12-16",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "L",
+      "margin": "96 runs"
+    },
+    {
+      "date": "2026-12-15",
+      "opponent": "Australia",
+      "opponentShort": "AUS",
+      "result": "L",
+      "margin": "5 wkts"
+    },
+    {
+      "date": "2026-12-13",
+      "opponent": "India",
+      "opponentShort": "IND",
+      "result": "W",
+      "margin": "6 wkts"
+    },
     {
       "date": "2026-10-31",
       "opponent": "Pakistan",
@@ -86,34 +114,6 @@
       "opponentShort": "PAK",
       "result": "L",
       "margin": "5 wkts"
-    },
-    {
-      "date": "2026-04-25",
-      "opponent": "Bangladesh",
-      "opponentShort": "BAN",
-      "result": "W",
-      "margin": "7 wkts"
-    },
-    {
-      "date": "2026-04-22",
-      "opponent": "Bangladesh",
-      "opponentShort": "BAN",
-      "result": "W",
-      "margin": "4 wkts"
-    },
-    {
-      "date": "2026-04-20",
-      "opponent": "Bangladesh",
-      "opponentShort": "BAN",
-      "result": "L",
-      "margin": "3 wkts"
-    },
-    {
-      "date": "2026-01-27",
-      "opponent": "England",
-      "opponentShort": "ENG",
-      "result": "L",
-      "margin": "53 runs"
     }
   ],
   "players": []

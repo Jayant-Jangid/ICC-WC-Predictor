@@ -5,11 +5,46 @@
   "slug": "india",
   "group": null,
   "iccRanking": 1,
-  "eloRating": 1723,
-  "formScore": 0.778,
-  "championshipPct": 24.2,
-  "semifinalPct": 44.4,
+  "eloRating": 1758,
+  "formScore": 0.833,
+  "championshipPct": 32.1,
+  "semifinalPct": 53.5,
   "recentForm": [
+    {
+      "date": "2026-12-19",
+      "opponent": "South Africa",
+      "opponentShort": "SA",
+      "result": "W",
+      "margin": "130 runs"
+    },
+    {
+      "date": "2026-12-19",
+      "opponent": "Sri Lanka",
+      "opponentShort": "SL",
+      "result": "W",
+      "margin": "9 wkts"
+    },
+    {
+      "date": "2026-12-16",
+      "opponent": "South Africa",
+      "opponentShort": "SA",
+      "result": "W",
+      "margin": "80 runs"
+    },
+    {
+      "date": "2026-12-16",
+      "opponent": "Sri Lanka",
+      "opponentShort": "SL",
+      "result": "W",
+      "margin": "96 runs"
+    },
+    {
+      "date": "2026-12-13",
+      "opponent": "Sri Lanka",
+      "opponentShort": "SL",
+      "result": "L",
+      "margin": "6 wkts"
+    },
     {
       "date": "2026-11-15",
       "opponent": "New Zealand",
@@ -79,41 +114,6 @@
       "opponentShort": "ENG",
       "result": "W",
       "margin": "6 wkts"
-    },
-    {
-      "date": "2026-03-01",
-      "opponent": "Australia",
-      "opponentShort": "AUS",
-      "result": "L",
-      "margin": "185 runs"
-    },
-    {
-      "date": "2026-02-27",
-      "opponent": "Australia",
-      "opponentShort": "AUS",
-      "result": "L",
-      "margin": "5 wkts"
-    },
-    {
-      "date": "2026-02-24",
-      "opponent": "Australia",
-      "opponentShort": "AUS",
-      "result": "L",
-      "margin": "6 wkts"
-    },
-    {
-      "date": "2026-01-18",
-      "opponent": "New Zealand",
-      "opponentShort": "NZ",
-      "result": "L",
-      "margin": "41 runs"
-    },
-    {
-      "date": "2026-01-14",
-      "opponent": "New Zealand",
-      "opponentShort": "NZ",
-      "result": "L",
-      "margin": "7 wkts"
     }
   ],
   "players": []
